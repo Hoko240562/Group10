@@ -1,0 +1,8 @@
+admin@example.com,admin123,librarian
+member1@example.com,pass123,member
+thuannguyen@gmail.com,12062006,member
+thuannguyen@gmail.com,12062006,member
+Phancanhau@gmail.com,Phancanhhau123,member
+hau123,hau123,member
+hau123,hau123,member
+phancanhhau@gmail.com,Hauphan@9116.,member
